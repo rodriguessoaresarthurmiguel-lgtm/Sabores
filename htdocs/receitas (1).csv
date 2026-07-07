@@ -1,0 +1,16 @@
+id,tipo_receita,titulo_receita,ingredientes,modo_preparo,custo_total,tempo_preparo_minutos,rendimento_porcoes,criado_em,atualizado_em,usuario_id
+1,Sobremesa,Pudim de Leite Condensado,ovos;leite,bata no liquidificador,25.5,60,8,2026-01-10 14:00:00,2026-01-10 14:00:00,5
+2,Prato principal,Feijoada Completa,feijão preto,cozinhe o feijão,85.0,180,6,2026-01-10 15:30:00,2026-01-10 15:30:00,5
+3,Entrada,Coxinha de Frango,Coxinha de Frango,leve ao forno,15.0,45,10,2026-01-10 17:00:00,2026-01-10 17:00:00,5
+4,Prato principal,Lasanha de Presunto e Queijo,presunto; queijo,leve ao forno,45.0,50,4,2026-01-11 12:00:00,2026-01-11 12:00:00,2
+5,Sobremesa,Mousse de Maracujá,maracuja,bata no liquidificador,18.5,20,6,2026-01-11 13:15:00,2026-01-11 13:15:00,2
+6,Entrada,Pão de Queijo Mineiro,queijo,leve ao forno,12.0,40,20,2026-01-11 15:00:00,2026-01-11 15:00:00,2
+7,Prato principal,Risoto de Cogumelos,arroz; cogumelos,cozinhe o arroz,60.0,35,2,2026-01-12 19:00:00,2026-01-12 19:00:00,3
+8,Sobremesa,Bolo de Cenoura com Chocolate,cenoura,leve ao forno,22.0,50,12,2026-01-12 20:10:00,2026-01-12 20:10:00,3
+9,Prato principal,Filé de Peixe Grelhado,filé de peixe,leve ao forno,38.0,25,2,2026-01-12 21:00:00,2026-01-12 21:00:00,3
+10,Prato principal,Sopa de Legumes com Carne,legumes,leve ao fogo,28.0,45,4,2026-01-13 18:30:00,2026-01-13 18:30:00,4
+11,Entrada,Panqueca Americana,leite; manteiga,leve ao fogo,10.5,15,3,2026-01-13 19:15:00,2026-01-13 19:15:00,4
+12,Sobremesa,Brigadeiro Gourmet,chocolate,leve ao fogo,15.0,20,25,2026-01-13 20:00:00,2026-01-13 20:00:00,4
+13,"Prato principal",dsgdfsfmfklamfa,ajngfsssoijndfoidajmf,difhgjsijonfodsvjdo9fgjmodfsigjopcxkvd0og,1000.00,300,232235432,"2026-06-25 15:58:21","2026-06-25 15:58:21",2
+14,"Prato principal",gdsfgfdsgfd,dfhgfdhgdbfd,gfdhghg,0.00,0,0,"2026-06-25 15:58:37","2026-06-25 15:58:37",2
+15,Sobremesa,sdgsfdgfds,zsdgfdsgfs,"ds\dsazfzdxgf",0.00,0,0,"2026-06-25 16:40:20","2026-06-25 16:40:20",2

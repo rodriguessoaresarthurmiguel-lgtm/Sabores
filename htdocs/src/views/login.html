@@ -1,0 +1,45 @@
+<link rel="stylesheet" href="css/login.css">
+<script defer src="js/login.js"></script>
+
+<dialog id="viewlogin"> 
+    <div id="top-bar">   
+        <h3>Login</h3>
+        <div id="space02"></div>
+        <a onclick="document.getElementById('viewlogin').close()"> 
+            <img id="x" src="img/icones/x.svg" alt="X close modal">
+        </a>
+    </div>
+    <div id="logo_login">
+        <img id="logo_login_img" src="img/Sabores.png" alt="Logo da empresa Sabores">
+        <h1>Sabores</h1>
+    </div>
+    <form id="formulario" method="post" onsubmit="fazerLogin(); return false;">
+        <label for="nome" class="identificador item_form_login">Nome de usuário</label>
+        <input type="text" id="nome" name="nome" class="campo_input_login item_form_login">   
+        <label for="senha" class="identificador item_form_login">Senha</label>
+        <input type="password" id="senha" name="senha" class="campo_input_login item_form_login">
+
+        <button id="login_bt" class="item_form_login" type="submit">Login</button>
+        <button id="cancel_bt" class="item_form_login" type="button" onclick="document.getElementById('viewlogin').close()">Cancelar</button>
+    </form>
+
+    <div id="mensagem"></div>
+
+    <footer id="rodape_login">
+    <div>Sabores</div>
+    <div id="icones_login">
+        <a href="https://instagram.com.br" class="icone">
+            <img src="img/icones/instagram.svg" alt="Instagram" class="icone_img_login">
+        </a>
+
+        <a href="https://x.com.br" class="icone">
+            <img src="img/icones/twitter.svg" alt="Twitter" class="icone_img_login">
+        </a>
+
+        <a href="https://tiktok.com.br" class="icone">
+            <img src="img/icones/tiktok.svg" alt="TikTok" class="icone_img_login">
+        </a>
+    </div>
+    <div> Copyright - 2026</div>
+</footer>
+</dialog>
